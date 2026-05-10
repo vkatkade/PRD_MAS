@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-lowest": "#ffffff",
+                    "primary": "#a43716",
+                    "inverse-primary": "#ffb5a0",
+                    "background": "#fff8f6",
+                    "secondary-fixed-dim": "#c6c7c3",
+                    "on-background": "#251916",
+                    "on-tertiary-fixed": "#001f25",
+                    "tertiary-fixed": "#a5eeff",
+                    "surface-variant": "#f4ded8",
+                    "on-tertiary-fixed-variant": "#004e5a",
+                    "inverse-on-surface": "#ffede8",
+                    "surface-container-highest": "#f4ded8",
+                    "tertiary-container": "#008093",
+                    "primary-container": "#c54f2c",
+                    "secondary-container": "#e2e3df",
+                    "surface": "#fff8f6",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "error": "#ba1a1a",
+                    "surface-container": "#ffe9e4",
+                    "surface-dim": "#ecd5d0",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#a73918",
+                    "outline": "#8b716a",
+                    "on-surface-variant": "#58423c",
+                    "primary-fixed-dim": "#ffb5a0",
+                    "outline-variant": "#dfc0b7",
+                    "on-secondary-container": "#636562",
+                    "on-primary-fixed-variant": "#862201",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#fff1ed",
+                    "on-primary-container": "#fffbff",
+                    "primary-fixed": "#ffdbd1",
+                    "surface-container-high": "#fae3dd",
+                    "on-secondary-fixed": "#1a1c1a",
+                    "secondary-fixed": "#e2e3df",
+                    "error-container": "#ffdad6",
+                    "tertiary": "#006575",
+                    "on-surface": "#251916",
+                    "tertiary-fixed-dim": "#6bd5eb",
+                    "inverse-surface": "#3b2d2a",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed": "#3b0900",
+                    "secondary": "#5d5f5c",
+                    "surface-bright": "#fff8f6",
+                    "on-secondary-fixed-variant": "#454745",
+                    "on-tertiary-container": "#f8fdff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "xl": "48px",
+                    "md": "16px",
+                    "xxl": "96px",
+                    "sm": "8px",
+                    "container-max": "1120px",
+                    "unit": "4px",
+                    "gutter": "24px",
+                    "lg": "24px"
+            },
+            "fontFamily": {
+                    "h2": ["Space Grotesk"],
+                    "h3": ["Space Grotesk"],
+                    "body-md": ["Manrope"],
+                    "label-sm": ["Manrope"],
+                    "h1": ["Space Grotesk"],
+                    "body-lg": ["Manrope"]
+            },
+            "fontSize": {
+                    "h2": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "h3": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "label-sm": ["13px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "h1": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>body {
+    background-color: #F4F3EE;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDXM2YLViMKvc1lUrujUNHawMJKTxtSQ2Vsc2FclekrRTi4WBEFpaVwfl1rBTBwDB01ghMWPn-XwC2fvQdhDEalvk5M6buhMU1qyUOuAo_NmgYchkqJTGVC4bWSG8Y-17L5cFN5Nb8zxj8L8Fk85f0lUFyOyn4m75Ct3Fh_B05fuqiKag_QZ1toC2Q9vC03k8erj3ALuBT-WNzruoAtrVf3QvqLo_O2SyPOVAcVPpOUsiGC3dhSVbcY66VfjA5Rf4cpxMrSokTQg4E);
+    background-blend-mode: multiply
+    }
+.inset-tactile {
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05)
+    }
+.paper-card {
+    background-color: #FCFBF9;
+    border: 1px solid #E0E1DD
+    }
+.status-pulse {
+    animation: pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite
+    }
+@keyframes pulse-ring {
+    0%, 100% {
+        opacity: 1;
+        } 50% {
+        opacity: .5;
+        }
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased text-on-surface">
+<!-- Top AppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-lg h-16 bg-surface dark:bg-surface-dim border-b border-outline-variant dark:border-outline">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary">menu</span>
+<h1 class="font-h2 text-h2 text-primary dark:text-primary-fixed-dim tracking-tight">Paper &amp; Logic</h1>
+</div>
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden border border-outline-variant">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A professional and friendly avatar of a creative editor, depicted in a minimalist flat illustration style. The character has short dark hair, wearing stylish glasses and a neutral terracotta-colored sweater. The background is a clean, warm ivory circle, maintaining the editorial and tactile aesthetic of the application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdrpu8c7ncGUxLlWcIzzt9R5-oqtJb86qRfmgV01LnMi-drs1-xfaIXxTUIlbpxOuvvllxD9nJNapBZ-nq5bWGAMzXl1c1g7ZaDTRwHOvI6eyQh4_4qh5ifMRlUkqiMSp-zI5XLKNI4EQpcOJ8-26dwuFRdDZ1VdVkBI1S40h54WBqkNiI1u1OO5O-IKLP_xUn1zbO3sOIdrw7iqCgJN2XdFRW5e335bK3vyKUkRVwswoMZoGOsdrqjiJvOPcEnmxyo_V-QGln8oY"/>
+</div>
+</header>
+<main class="pt-24 pb-32 px-md max-w-lg mx-auto min-h-screen">
+<!-- Document Header Area -->
+<div class="mb-lg">
+<div class="flex items-center gap-xs mb-xs">
+<span class="bg-secondary-container text-on-secondary-container font-label-sm text-label-sm px-2 py-0.5 rounded uppercase tracking-widest">v2.4 Draft</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm opacity-70 italic">— Generated by MAS</span>
+</div>
+<h2 class="font-h1 text-h2 text-on-background mb-sm">Project Requirements Document</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Final output generated by the PRD Authoring Pipeline.</p>
+</div>
+<!-- PRD Preview Pane (Tactile Card) -->
+<div class="space-y-md" id="prd-content-container">
+    <section class="paper-card p-lg">
+        <p class="font-body-md italic text-on-surface-variant">Loading PRD Content...</p>
+    </section>
+</div>
+</main>
+<!-- Bottom Navbar/Action Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex items-center justify-between px-lg h-20 bg-surface border-t border-outline-variant shadow-[0_-4px_24px_-8px_rgba(0,0,0,0.05)]">
+<div class="flex items-center gap-md">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Status: <span class="text-primary">Draft v1.0</span></span>
+</div>
+<div class="flex gap-sm">
+<button class="px-md py-sm border border-secondary text-on-surface font-label-sm hover:bg-surface-container-low transition-colors rounded">
+    Reject &amp; Rerun
+</button>
+<button class="px-lg py-sm bg-primary text-on-primary font-h3 text-body-lg flex items-center gap-2 rounded shadow hover:-translate-y-px transition-all">
+<span class="material-symbols-outlined text-sm">cloud_upload</span>
+    Export to Google Docs
+</button>
+</div>
+</nav>
+
+<script>
+const urlParams = new URLSearchParams(window.location.search);
+const sessionId = urlParams.get('session_id');
+
+async function loadPrd() {
+    if (!sessionId) return;
+    try {
+        const res = await fetch(`/sessions/${sessionId}/prd`);
+        const data = await res.json();
+        const container = document.getElementById('prd-content-container');
+        if (data.content) {
+            container.innerHTML = `<section class="paper-card p-lg"><pre class="font-body-md text-on-surface whitespace-pre-wrap font-sans">${data.content}</pre></section>`;
+        } else {
+            container.innerHTML = `<section class="paper-card p-lg"><p class="text-error">Failed to load content.</p></section>`;
+        }
+    } catch(e) {
+        console.error("Failed to load PRD", e);
+    }
+}
+if (sessionId) loadPrd();
+</script>
+
+<!-- Visual Texture Overlay -->
+<div class="pointer-events-none fixed inset-0 z-[100] opacity-[0.03] mix-blend-multiply bg-[url('https://www.transparenttextures.com/patterns/stardust.png')]"></div>
+</body></html>

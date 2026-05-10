@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Session Setup - Paper &amp; Logic</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#636562",
+                        "on-primary-fixed": "#3b0900",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#a43716",
+                        "secondary": "#5d5f5c",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#001f25",
+                        "on-secondary-fixed": "#1a1c1a",
+                        "error-container": "#ffdad6",
+                        "secondary-container": "#e2e3df",
+                        "primary-container": "#c54f2c",
+                        "surface": "#fff8f6",
+                        "on-primary-container": "#fffbff",
+                        "outline-variant": "#dfc0b7",
+                        "on-secondary-fixed-variant": "#454745",
+                        "on-error-container": "#93000a",
+                        "primary-fixed-dim": "#ffb5a0",
+                        "on-surface": "#251916",
+                        "tertiary-fixed": "#a5eeff",
+                        "on-primary-fixed-variant": "#862201",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#fff1ed",
+                        "on-background": "#251916",
+                        "inverse-primary": "#ffb5a0",
+                        "on-tertiary": "#ffffff",
+                        "background": "#fff8f6",
+                        "tertiary-container": "#008093",
+                        "surface-variant": "#f4ded8",
+                        "secondary-fixed-dim": "#c6c7c3",
+                        "surface-container": "#ffe9e4",
+                        "on-tertiary-fixed-variant": "#004e5a",
+                        "surface-tint": "#a73918",
+                        "tertiary": "#006575",
+                        "inverse-on-surface": "#ffede8",
+                        "surface-container-highest": "#f4ded8",
+                        "tertiary-fixed-dim": "#6bd5eb",
+                        "outline": "#8b716a",
+                        "inverse-surface": "#3b2d2a",
+                        "primary-fixed": "#ffdbd1",
+                        "on-tertiary-container": "#f8fdff",
+                        "secondary-fixed": "#e2e3df",
+                        "on-surface-variant": "#58423c",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#ecd5d0",
+                        "surface-container-high": "#fae3dd",
+                        "surface-bright": "#fff8f6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "lg": "24px",
+                        "gutter": "24px",
+                        "sm": "8px",
+                        "xl": "48px",
+                        "xs": "4px",
+                        "container-max": "1120px",
+                        "unit": "4px",
+                        "xxl": "96px"
+                    },
+                    "fontFamily": {
+                        "h2": ["Space Grotesk"],
+                        "body-lg": ["Manrope"],
+                        "h3": ["Space Grotesk"],
+                        "h1": ["Space Grotesk"],
+                        "body-md": ["Manrope"],
+                        "label-sm": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "h2": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "h3": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "h1": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "label-sm": ["13px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #F4F3EE;
+            background-image: radial-gradient(#E0E1DD 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+            background-repeat: repeat;
+            -webkit-font-smoothing: antialiased;
+        }
+        .paper-surface {
+            background-color: #FCFBF9;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
+        }
+        .dashed-border {
+            border: 2px dashed #E0E1DD;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .btn-terracotta {
+            background-color: #D95D39;
+        }
+        .btn-inset:active {
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+            transform: translateY(1px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-background selection:bg-primary-fixed-dim min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-[#F4F3EE] dark:bg-stone-900 border-b border-[#E0E1DD] dark:border-stone-800 flex justify-between items-center w-full px-6 py-3 max-w-full sticky top-0 z-50">
+<div class="flex items-center gap-4">
+<span class="text-lg font-bold uppercase tracking-widest text-stone-900 dark:text-stone-100 font-['Space_Grotesk']">Paper &amp; Logic</span>
+</div>
+<div class="flex items-center gap-md">
+<button class="material-symbols-outlined text-stone-500 hover:bg-[#E0E1DD]/50 p-2 rounded transition-colors" data-icon="history">history</button>
+<button class="material-symbols-outlined text-stone-500 hover:bg-[#E0E1DD]/50 p-2 rounded transition-colors" data-icon="settings">settings</button>
+<div class="w-8 h-8 bg-surface-container-highest border border-outline-variant flex items-center justify-center text-xs font-bold text-on-surface-variant">PL</div>
+</div>
+</header>
+<main class="flex-grow w-full max-w-md mx-auto px-lg pt-xl pb-xxl">
+<!-- Page Title -->
+<div class="mb-xl">
+<h1 class="font-h1 text-h2 text-on-background">Session Setup</h1>
+<p class="text-on-secondary-container mt-xs font-body-md italic">Define the parameters for your next breakthrough document.</p>
+</div>
+<div class="space-y-xl">
+<!-- Section 1: Template -->
+<section class="space-y-sm">
+<label class="font-label-sm text-label-sm uppercase text-secondary">Section 01 / Template</label>
+<div class="paper-surface border border-[#E0E1DD] p-md">
+<label class="block text-xs font-bold text-on-surface-variant mb-xs" for="google-doc-url">Google Doc URL (PRD template)</label>
+<input class="w-full bg-transparent border-0 border-b border-[#E0E1DD] focus:ring-0 focus:border-primary px-0 py-sm font-body-md placeholder:text-stone-300" id="google-doc-url" placeholder="https://docs.google.com/document/d/..." type="text"/>
+</div>
+<p class="text-[11px] text-secondary/70 px-xs">Attach the primary structure you want to follow.</p>
+</section>
+<!-- Section 2: References -->
+<section class="space-y-sm">
+<label class="font-label-sm text-label-sm uppercase text-secondary">Section 02 / References</label>
+<div class="paper-surface border border-[#E0E1DD] divide-y divide-[#E0E1DD]">
+<div class="p-md bg-surface-container-lowest flex items-center justify-between">
+<span class="text-xs font-bold text-on-surface-variant">Attach Reference Doc URLs</span>
+<button class="text-primary font-label-sm flex items-center gap-xs hover:underline">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                            Add URL
+                        </button>
+</div>
+<!-- Reference List Item -->
+<div class="p-md flex items-center gap-md group">
+<span class="material-symbols-outlined text-secondary" data-icon="attachment">attachment</span>
+<div class="flex-grow overflow-hidden">
+<p class="text-sm font-medium truncate">Competitor_Analysis_Q3.pdf</p>
+<p class="text-[11px] text-secondary">Added 2 mins ago</p>
+</div>
+<button class="material-symbols-outlined text-stone-300 hover:text-error transition-colors" data-icon="close">close</button>
+</div>
+<div class="p-md flex items-center gap-md group">
+<span class="material-symbols-outlined text-secondary" data-icon="attachment">attachment</span>
+<div class="flex-grow overflow-hidden">
+<p class="text-sm font-medium truncate">User_Interview_Synthesis.md</p>
+<p class="text-[11px] text-secondary">Added 5 mins ago</p>
+</div>
+<button class="material-symbols-outlined text-stone-300 hover:text-error transition-colors" data-icon="close">close</button>
+</div>
+</div>
+</section>
+<!-- Section 3: Style -->
+<section class="space-y-sm">
+<label class="font-label-sm text-label-sm uppercase text-secondary">Section 03 / Style</label>
+<div class="dashed-border bg-surface/50 p-xl flex flex-col items-center justify-center text-center space-y-md">
+<div class="w-12 h-12 bg-surface-container-lowest border border-[#E0E1DD] flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-2xl" data-icon="upload_file">upload_file</span>
+</div>
+<div>
+<h3 class="text-sm font-bold text-on-surface">Golden PRD Style Examples</h3>
+<p class="text-xs text-secondary mt-xs px-md">Drag and drop or click to upload previous PRDs that match the tone and depth you want to achieve.</p>
+</div>
+<button class="px-lg py-sm border border-secondary text-secondary font-label-sm hover:bg-secondary hover:text-white transition-all btn-inset">
+                        Select Files
+                    </button>
+</div>
+</section>
+<!-- Sidenote reinforce the aesthetic -->
+<div class="pt-md border-t border-[#E0E1DD]">
+<div class="flex gap-sm">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="info">info</span>
+<p class="text-[11px] leading-relaxed text-secondary italic">
+                        All uploaded materials are processed through our secure sandbox. Paper &amp; Logic ensures your intellectual property remains private and is only used for session context.
+                    </p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Action -->
+<footer class="fixed bottom-0 left-0 w-full bg-[#FCFBF9] border-t border-[#E0E1DD] px-lg py-md z-50">
+<div class="max-w-md mx-auto">
+<button id="start-session-btn" class="w-full btn-terracotta text-white py-md font-h3 text-body-lg flex items-center justify-center gap-md btn-inset">
+                Start Session
+                <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</footer>
+<!-- SideNavBar (Hidden on Mobile) -->
+<aside class="hidden md:flex fixed left-0 top-0 h-full w-64 bg-[#FCFBF9] border-r border-[#E0E1DD] flex-col pt-16 z-40">
+<div class="px-6 py-4 flex items-center gap-3">
+<div class="w-10 h-10 bg-primary/10 flex items-center justify-center text-primary border border-primary/20">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+</div>
+<div>
+<h2 class="text-sm font-bold text-stone-900">Project Alpha</h2>
+<p class="text-[10px] text-stone-500 uppercase tracking-tighter">PRD Draft v1.2</p>
+</div>
+</div>
+<nav class="mt-xl flex flex-col">
+<a class="flex items-center gap-3 bg-[#E0E1DD] text-stone-900 px-6 py-3 border-l-4 border-[#D95D39] font-['Space_Grotesk'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+                Workspace
+            </a>
+<a class="flex items-center gap-3 text-stone-600 px-6 py-3 hover:bg-[#F4F3EE] transition-all font-['Space_Grotesk'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="auto_stories">auto_stories</span>
+                Library
+            </a>
+<a class="flex items-center gap-3 text-stone-600 px-6 py-3 hover:bg-[#F4F3EE] transition-all font-['Space_Grotesk'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="attachment">attachment</span>
+                Context
+            </a>
+<a class="flex items-center gap-3 text-stone-600 px-6 py-3 hover:bg-[#F4F3EE] transition-all font-['Space_Grotesk'] text-sm font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+                Archive
+            </a>
+</nav>
+<div class="mt-auto p-6">
+<button class="w-full py-sm border-2 border-primary text-primary font-bold text-xs uppercase tracking-widest hover:bg-primary hover:text-white transition-colors">
+                New Document
+            </button>
+</div>
+</aside>
+<script>
+document.getElementById('start-session-btn').addEventListener('click', async () => {
+    const docUrl = document.getElementById('google-doc-url').value;
+    if (!docUrl) {
+        alert("Please enter a Google Doc URL");
+        return;
+    }
+    
+    // Disable button to show loading
+    const btn = document.getElementById('start-session-btn');
+    const originalText = btn.innerHTML;
+    btn.innerHTML = "Starting...";
+    btn.disabled = true;
+
+    try {
+        const res = await fetch('/sessions', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify({ google_doc_url: docUrl, ref_docs: [] })
+        });
+        const data = await res.json();
+        
+        if (data.session_id) {
+            // Redirect to dashboard with session_id
+            window.location.href = `/ui/dashboard.html?session_id=${data.session_id}`;
+        } else {
+            alert("Failed to start session.");
+            btn.innerHTML = originalText;
+            btn.disabled = false;
+        }
+    } catch (err) {
+        console.error(err);
+        alert("Error connecting to server.");
+        btn.innerHTML = originalText;
+        btn.disabled = false;
+    }
+});
+</script>
+</body></html>
